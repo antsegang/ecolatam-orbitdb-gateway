@@ -1,0 +1,111 @@
+# ============================================================
+# 🧠 BASE GENERAL NODE
+# ============================================================
+node_modules/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.pnpm-debug.log*
+
+# ============================================================
+# 🗄️ ENTORNOS Y CONFIGURACIONES
+# ============================================================
+.env
+.env.*
+!.env.example             # permite incluir el ejemplo de variables
+config/orbitdb-config.json
+src/orbitdb/identity/
+src/orbitdb/data/
+config/*.bak
+*.local.json
+
+# ============================================================
+# 🧱 COMPILACIONES Y CACHES
+# ============================================================
+dist/
+build/
+.cache/
+.tmp/
+tmp/
+logs/
+*.log
+logs/*.log
+
+# ============================================================
+# 🔑 CLAVES, CERTIFICADOS Y CREDENCIALES
+# ============================================================
+*.pem
+*.key
+*.crt
+*.csr
+*.pfx
+*.cer
+*.jks
+*.keystore
+*.p12
+secret.json
+credentials.json
+secrets/
+keys/
+ssl/
+auth/
+
+# ============================================================
+# 🧩 ARCHIVOS DE SERVIDOR O SISTEMA
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ============================================================
+# 🚀 BACKUPS Y TEMPORALES
+# ============================================================
+*.bak
+*.old
+*.orig
+*.tmp
+*.temp
+*.log.old
+*.gz
+*.zip
+*.tar
+*.tar.gz
+
+# ============================================================
+# 🧱 ORBITDB / IPFS GATEWAY SPECIFIC
+# ============================================================
+# No exponer identidades OrbitDB ni data local
+orbitdb/
+src/orbitdb/identity/
+src/orbitdb/data/
+src/orbitdb/ipfs/
+orbitdb-keystore/
+orbitdb-peers/
+ipfs/
+ipfs-repo/
+.ipfs/
+.ipfsdata/
+.ipfs-keystore/
+# Cache local de OrbitDB
+orbitdb_cache/
+orbitdb_logs/
+orbitdb_temp/
+ipfs_cache/
+ipfs_temp/
+tmp-blockstore-test/
+
+# ============================================================
+# 🧪 TESTING
+# ============================================================
+coverage/
+test-results/
+__tests__/
+__mocks__/
+*.test.js
+*.spec.js

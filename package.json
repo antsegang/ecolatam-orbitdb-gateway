@@ -1,0 +1,44 @@
+{
+  "name": "ecolatam-orbitdb-gateway",
+  "version": "1.0.0",
+  "description": "EcoLATAM OrbitDB Gateway — conexión entre IPFS, OrbitDB y microservicios Web2.5",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@chainsafe/libp2p-gossipsub": "^14.1.1",
+    "@chainsafe/libp2p-noise": "^11.0.2",
+    "@chainsafe/libp2p-yamux": "^8.0.1",
+    "@ipld/dag-cbor": "^9.2.5",
+    "@libp2p/dcutr": "^2.0.0",
+    "@libp2p/identify": "^3.0.39",
+    "@libp2p/mdns": "^11.0.47",
+    "@libp2p/ping": "^2.0.0",
+    "@libp2p/tcp": "^10.1.19",
+    "@orbitdb/core": "^2.5.0",
+    "blockstore-level": "^3.0.2",
+    "body-parser": "^1.20.3",
+    "cors": "^2.8.5",
+    "datastore-level": "^9.0.4",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "helia": "^4.2.6",
+    "jsonwebtoken": "^9.0.2",
+    "kubo-rpc-client": "^5.0.2",
+    "libp2p": "^2.8.12",
+    "multiformats": "^13.4.1",
+    "uuid": "^11.1.0",
+    "winston": "^3.13.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "author": "EcoLATAM Labs",
+  "license": "MIT"
+}
